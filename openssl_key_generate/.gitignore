@@ -1,0 +1,11 @@
+build/
+.qtcreator/
+key_[0-9][0-9][0-9]/
+*.user
+*.autosave
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe

@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: miniservice
+  datasource:
+    url: jdbc:mysql://localhost:3308/?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Tokyo&allowPublicKeyRetrieval=true&useSSL=false
+    username: root
+    password: ${MINISERVICE_DB_PASSWORD:123456}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+app:
+  database:
+    name: mini_token
+  keys:
+    client-public: D:/project_x/token_api_projects/key_client/public_key.pem
+    springboot-public: D:/project_x/token_api_projects/key_springboot/public_key.pem
+    springboot-private: D:/project_x/token_api_projects/key_springboot/private_key.pem
+    php-public: D:/project_x/token_api_projects/key_php/public_key.pem
+  php:
+    base-url: https://miniphp.local

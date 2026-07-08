@@ -1,0 +1,53 @@
+# Key and certificate material
+/key_*/
+**/key_[0-9]*/
+*.pem
+*.key
+*.crt
+*.cer
+*.csr
+*.der
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+
+# Qt / CMake temporary files
+**/build/
+**/cmake-build-*/
+**/.qtcreator/
+**/.qtc_clangd/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/CMakeCache.txt.prev
+**/cmake_install.cmake
+**/Makefile
+**/*_autogen/
+*.user
+*.user.*
+*.pro.user
+*.autosave
+*.obj
+*.o
+*.lib
+*.exp
+*.exe
+
+# Spring Boot / Java build output
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# IDE and OS noise
+**/.idea/
+**/.vscode/
+**/.vs/
+.DS_Store
+Thumbs.db
